@@ -1,20 +1,20 @@
 {
-  "name": "zipcodes",
-  "package": "zipcodes",
-  "version": "1.0.0",
-  "title": "مكتبة zipcodes — مكتبة zipcodes للغة APL للغة APL",
-  "description": "مكتبة zipcodes للغة APL. كلمات عربية للغة APL تلف حزمة zipcodes.",
-  "entry": "zipcodes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zipcodes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zipcodes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zipcodes"
+ "name": "zipcodes",
+ "package": "zipcodes",
+ "version": "1.0.0",
+ "title": "مكتبة zipcodes للغة APL",
+ "description": "مكتبة zipcodes للغة APL. كلمات عربية للغة APL تلف حزمة zipcodes.",
+ "entry": "zipcodes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zipcodes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zipcodes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zipcodes"
 }
